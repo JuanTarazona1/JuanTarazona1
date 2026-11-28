@@ -1,4 +1,4 @@
-# 👋 ¡Hola! Soy Juan,
+# ¡Hola! Soy Juan,
 
 Soy Frontend. Me interesa el diseño web y lo que conlleva darle un buen estilo.
 
