@@ -12,5 +12,5 @@ Soy Frontend. Me interesa el diseño web y lo que conlleva darle un buen estilo.
 - [App Web Diseño Digital](https://github.com/JuanTarazona1/Pagina_Web)
 
 ## 📫 Encuéntrame
-- LinkedIn: 
+- LinkedIn: https://www.linkedin.com/in/juan-tarazona-55a001369/
 - Portafolio: https://github.com/JuanTarazona1
