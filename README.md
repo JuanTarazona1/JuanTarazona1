@@ -1,16 +1,16 @@
-## Hi there 👋
+# 👋 ¡Hola! Soy Juan,
 
-<!--
-**JuanTarazona1/JuanTarazona1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy Frontend. Me interesa el diseño web y lo que conlleva darle un buen estilo.
 
-Here are some ideas to get you started:
+![Banner](banner-frontend-juan.svg)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologías
+- Lenguajes: HTML - CSS - JS - REACT - TAILWIND
+- Herramientas: Git - GITHUB - MYSQL
+
+## 🚀 Proyectos destacados
+- [Nombre del proyecto](https://github.com/usuario/repositorio): descripción breve.
+
+## 📫 Encuéntrame
+- LinkedIn: [tu enlace]
+- Portafolio: [tu enlace]
