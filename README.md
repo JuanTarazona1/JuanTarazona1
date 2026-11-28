@@ -9,8 +9,8 @@ Soy Frontend. Me interesa el diseño web y lo que conlleva darle un buen estilo.
 - Herramientas: Git - GITHUB - MYSQL
 
 ## 🚀 Proyectos destacados
-- [Nombre del proyecto](https://github.com/usuario/repositorio): descripción breve.
+- [App Web Diseño Digital](https://github.com/JuanTarazona1/Pagina_Web)
 
 ## 📫 Encuéntrame
-- LinkedIn: [tu enlace]
-- Portafolio: [tu enlace]
+- LinkedIn: 
+- Portafolio: https://github.com/JuanTarazona1
