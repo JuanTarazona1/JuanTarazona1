@@ -2,7 +2,7 @@
 
 Soy Frontend. Me interesa el diseño web y lo que conlleva darle un buen estilo.
 
-![Banner](banner-frontend-juan.svg)
+![Banner de Frontend](./banner-frontend-juan.svg)
 
 ## 🛠️ Tecnologías
 - Lenguajes: HTML - CSS - JS - REACT - TAILWIND
