@@ -5,8 +5,6 @@ Me gusta crear aplicaciones web que resuelvan problemas concretos. En este mundo
 
 Siempre estoy aprendiendo algo nuevo y buscando proyectos que me desafíen, me ayuden a crecer y me permitan aportar valor desde el primer momento.
 
-![Banner de Frontend](./banner-frontend-juan.svg)
-
 ## Tecnologias y herramientas
 ## Lenguages
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
