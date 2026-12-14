@@ -1,6 +1,10 @@
-# ¡Hola! Soy Juan,
+# Hola, soy Juan Tarazona
+Desarrollador Frontend
+Colombia 
 
-Soy Frontend. Me interesa el diseño web y lo que conlleva darle un buen estilo.
+Me gusta crear aplicaciones web que resuelvan problemas concretos. En este mundo he encontrado un interés de entender cómo funciona el software y así adquirir conocimiento y ponerlo en práctica con cada nuevo proyecto.
+
+Siempre estoy aprendiendo algo nuevo y buscando proyectos que me desafíen, me ayuden a crecer y me permitan aportar valor desde el primer momento.
 
 ![Banner de Frontend](./banner-frontend-juan.svg)
 
