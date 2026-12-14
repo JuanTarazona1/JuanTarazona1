@@ -1,5 +1,5 @@
 # Hola, soy Juan Tarazona
-### Desarrollador Frontend - Colombia 
+#### Desarrollador Frontend - Colombia 
 
 Me gusta crear aplicaciones web que resuelvan problemas concretos. En este mundo he encontrado un interés de entender cómo funciona el software y así adquirir conocimiento y ponerlo en práctica con cada nuevo proyecto.
 
